@@ -2,7 +2,7 @@ import json,os,urllib.request as r
 U=os.environ["MAKEFUN_ENV_URL"]
 M=[ord(c)-49 for c in "09591110266358847;;8<??;@AAA1110"]
 K=[ord(c)-55 for c in "17:47=:47=@:=C@::@C=:@=74:=74:71"]
-A=(1,1,-1,-1);B=(-1,1,-1,1);S=[-1]*128
+B=(-1,1,-1,1);A=(1,1,-1,-1);S=[-1]*128
 for q in range(32):
  r_,f=q//4,(q&3)*2+q//4%2
  for d in range(4):
@@ -56,7 +56,7 @@ def E(b,w,k,s):
   else:a-=100;c-=M[z]
  n=(b|w).bit_count();a+=int(a*(24-n)/96)+c
  return a if s==0 else -a
-T={};N=0;L=0;Z=0;D=14000;H=[0]*2048;R=[[0,0]for _ in range(128)]
+D=14000;T={};N=0;L=0;Z=0;H=[0]*2048;R=[[0,0]for _ in range(128)]
 def X(b,w,k,s,q,d,a,e,p,g,c):
  global N,Z
  N+=1
